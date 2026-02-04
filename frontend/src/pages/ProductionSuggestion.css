@@ -1,0 +1,88 @@
+.empty-state {
+  text-align: center;
+  padding: 4rem 2rem;
+}
+
+.empty-state h3 {
+  margin: 1rem 0;
+  color: #666;
+}
+
+.empty-state p {
+  color: #999;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.total-value-card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  text-align: center;
+}
+
+.total-value-card h3 {
+  color: white;
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
+
+.total-value {
+  font-size: 3rem;
+  font-weight: 700;
+  margin: 1rem 0;
+}
+
+.production-table {
+  margin-top: 1rem;
+}
+
+.production-table .product-name {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.production-table .quantity {
+  font-weight: 600;
+  color: #007bff;
+}
+
+.production-table .unit-value {
+  color: #666;
+}
+
+.production-table .total-value-cell {
+  font-weight: 600;
+  color: #28a745;
+  font-size: 1.1rem;
+}
+
+.info-card {
+  background-color: #e7f3ff;
+  border-left: 4px solid #007bff;
+}
+
+.info-card h4 {
+  color: #007bff;
+  margin-bottom: 0.5rem;
+}
+
+.info-card p {
+  color: #555;
+  line-height: 1.6;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .total-value {
+    font-size: 2rem;
+  }
+
+  .production-table {
+    font-size: 0.9rem;
+  }
+
+  .production-table th,
+  .production-table td {
+    padding: 8px 4px;
+  }
+}

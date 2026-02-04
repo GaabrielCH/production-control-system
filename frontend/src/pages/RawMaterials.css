@@ -1,0 +1,25 @@
+.table-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.stock-badge {
+  padding: 4px 12px;
+  border-radius: 12px;
+  background-color: #28a745;
+  color: white;
+  font-weight: 500;
+  display: inline-block;
+}
+
+.stock-badge.low-stock {
+  background-color: #dc3545;
+}
+
+@media (max-width: 768px) {
+  .table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}
